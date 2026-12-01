@@ -2,9 +2,9 @@
 
 # Hi there, I'm Muhammad Fawaaz Dhawi 👋
 
-### Full-Stack Developer • AI & 3D Web Builder • Computer Vision & Game Dev
+### Full-Stack Developer • AI & 3D Web Builder • Media Pipeline & MCP Developer
 
-*Building end-to-end web applications, interactive 3D/AI experiences, and real-time business systems from Indonesia 🇮🇩*
+*Building end-to-end web applications, AI-powered media tools, interactive 3D experiences, and real-time business systems from Indonesia 🇮🇩*
 
 [![GitHub](https://img.shields.io/badge/GitHub-Fawaazdhawi-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Fawaazdhawi)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Site-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white)](https://porto-three-gules.vercel.app)
@@ -17,8 +17,9 @@
 
 ## 👨‍💻 About Me
 
-I'm **Fawaaz**, a software developer from Indonesia who loves turning complex ideas into fast, interactive, and practical digital products. My journey started from curiosity about **game logic and computer vision**, and grew into building **full-stack production web applications**.
+I'm **Fawaaz**, a software developer from Indonesia who loves turning complex ideas into fast, interactive, and practical digital products. My journey started from curiosity about **game logic and computer vision**, and grew into building **full-stack production web apps, AI pipelines, and custom MCP servers**.
 
+- 🎬 **AI Media Pipelines & MCP Tooling:** Building GPU-accelerated video automation (Whisper CUDA, FFmpeg/NVENC, Ollama/Gemini highlight detection) and custom **Model Context Protocol (MCP)** servers for AI agents.
 - 🚀 **Full-Stack Web & Enterprise Apps:** Developing end-to-end systems—from ERP, digital payment & receipt platforms, to real-time inventory dashboards.
 - 🧭 **Interactive 3D & AI Integration:** Combining 3D WebGL, interactive 2D canvas, local LLMs, and generative AI APIs to create smart, responsive user experiences.
 - 🎮 **Computer Vision & Game Dev:** Experimenting with real-time camera detection and interactive game development.
@@ -37,14 +38,14 @@ I'm **Fawaaz**, a software developer from Indonesia who loves turning complex id
 #### 🎨 Frontend & Interactive 2D/3D
 <img src="https://go-skill-icons.vercel.app/api/icons?i=react,vite,tailwindcss,reactrouter,threejs,framer&titles=true" alt="Frontend & 3D" />
 
-#### ⚙️ Backend & APIs
-<img src="https://go-skill-icons.vercel.app/api/icons?i=nodejs,expressjs,fastapi,laravel,prisma,sqlalchemy,jwt&titles=true" alt="Backend & APIs" />
+#### ⚙️ Backend, APIs & MCP
+<img src="https://go-skill-icons.vercel.app/api/icons?i=nodejs,expressjs,fastapi,laravel,prisma,sqlalchemy,pydantic,mcp,jwt&titles=true" alt="Backend, APIs & MCP" />
 
-#### 🧠 AI, Computer Vision & Game Dev
-<img src="https://go-skill-icons.vercel.app/api/icons?i=ollama,gemini,pytorch,opencv,numpy,pygame&titles=true" alt="AI, Computer Vision & Game Dev" />
+#### 🧠 AI, Computer Vision & Media
+<img src="https://go-skill-icons.vercel.app/api/icons?i=ollama,gemini,pytorch,cuda,opencv,numpy,ffmpeg,pygame&titles=true" alt="AI, Computer Vision & Media" />
 
 #### 🗄️ Databases & BaaS
-<img src="https://go-skill-icons.vercel.app/api/icons?i=postgresql,mysql,supabase,firebase&titles=true" alt="Databases & BaaS" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=postgresql,mysql,sqlite,supabase,firebase&titles=true" alt="Databases & BaaS" />
 
 #### 🐳 DevOps, Deployment & Tools
 <img src="https://go-skill-icons.vercel.app/api/icons?i=docker,nginx,vercel,git,github&titles=true" alt="DevOps & Tools" />
@@ -57,6 +58,7 @@ I'm **Fawaaz**, a software developer from Indonesia who loves turning complex id
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
+| **[🎬 AutoClipping — AI Gaming Auto-Clipper](https://github.com/Fawaazdhawi/AutoClipping)** | Vertical 9:16 split-screen gaming studio with **Whisper CUDA** transcription, hybrid **Ollama / Gemini** highlight detection, CapCut word-by-word subtitles, **NVIDIA NVENC / FFmpeg** rendering, and a built-in **MCP server**. | <img src="https://go-skill-icons.vercel.app/api/icons?i=react,typescript,tailwindcss,fastapi,ollama,gemini,cuda,ffmpeg,mcp&titles=true" height="28" alt="AutoClipping Stack" /> |
 | **[🧭 Wayfinder — Kiosk Indoor Navigation](https://github.com/Fawaazdhawi/Kiosk-Indoor-Navigation)** | 3D WebGL & 2D interactive multi-floor mall navigator with **A\* pathfinding**, visual map editor, and local conversational AI assistant (**Ollama Qwen 2.5** + **SentenceTransformers**). | <img src="https://go-skill-icons.vercel.app/api/icons?i=react,threejs,fastapi,postgresql,ollama,pytorch&titles=true" height="28" alt="Wayfinder Stack" /> |
 | **[📦 Inventaris Management System](https://github.com/Fawaazdhawi/Inventaris-Management-FE)** ([BE](https://github.com/Fawaazdhawi/Inventaris-Management-BE) · [Demo](https://inventaris-management-fe.vercel.app)) | Full-stack inventory management web app with **real-time WebSocket updates** (Laravel Reverb + Echo), Sanctum auth, and **PDF/Excel report export**. | <img src="https://go-skill-icons.vercel.app/api/icons?i=react,tailwindcss,laravel,docker,vercel&titles=true" height="28" alt="Inventaris Stack" /> |
 | **[🏛️ ProjectLayap (Lab B201 Platform)](https://github.com/Fawaazdhawi/ProjectLayap)** | Full-stack profile & management web platform for Lab B201 with REST API authentication, file uploads, and containerized deployment. | <img src="https://go-skill-icons.vercel.app/api/icons?i=react,tailwindcss,expressjs,mysql,supabase,nginx,docker&titles=true" height="28" alt="ProjectLayap Stack" /> |
