@@ -2,7 +2,7 @@
 
 # Hi there, I'm Muhammad Fawaaz Dhawi 👋
 
-### Full-Stack Developer • AI & 3D Web Builder • Media Pipeline & MCP Developer
+### Full-Stack Developer • AI & 3D Web Builder • Computer Vision & Game Dev
 
 *Building end-to-end web applications, AI-powered media tools, interactive 3D experiences, and real-time business systems from Indonesia 🇮🇩*
 
